@@ -1,0 +1,7 @@
+Team sync - August 20.
+
+Sara gave a quick update on the website redesign. She said the homepage mockups are done and the team liked the new color scheme. Omar mentioned the checkout flow still has a bug where the discount code field doesn't validate correctly.
+
+The team decided to delay the launch by one week to fix the checkout bug.
+
+Omar will fix the checkout validation bug. Someone needs to update the FAQ page, but it wasn't clear who. No date was given for the FAQ update.

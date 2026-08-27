@@ -1,0 +1,30 @@
+Quarterly Planning Meeting - Transcript
+Attendees: Layla (Product), Daniel (Engineering), Priya (Marketing), Ahmed (Sales)
+
+Layla: Let's start with the Q3 roadmap. We have three big items: the mobile app redesign, the new billing system, and the partner API.
+
+Daniel: Engineering can commit to the billing system this quarter. The mobile redesign will need to wait until Q4 because we're short two engineers.
+
+Layla: Okay, that's a decision then - billing system ships in Q3, mobile redesign moves to Q4.
+
+Priya: For marketing, we want to run a campaign around the billing system launch. I'll need final copy approved two weeks before launch.
+
+Ahmed: Sales has been asking about the partner API for months. Customers are blocked without it.
+
+Daniel: We can start a design spike on the partner API in Q3 but won't ship it until Q4 at the earliest.
+
+Layla: Agreed - partner API design spike starts this quarter, full implementation targeted for Q4.
+
+Daniel: I'll also raise the engineer staffing gap with HR since that's blocking the mobile redesign timeline.
+
+Priya: I will draft the campaign brief for the billing launch by September 5th.
+
+Ahmed: I'll update the top 10 blocked customers with the revised partner API timeline by end of this week.
+
+Layla: Great. One more thing - we decided last meeting to sunset the legacy reporting dashboard. Daniel, can you confirm the sunset date?
+
+Daniel: Legacy dashboard will be turned off on October 1st. I'll send the deprecation notice to customers, but I haven't picked an exact date for that yet.
+
+Layla: Let's also decide on the offsite. We agreed to hold it in November, exact date still to be determined.
+
+Meeting adjourned.

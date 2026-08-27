@@ -1,12 +1,17 @@
 """Streamlit UI for the AI Meeting Minutes Generator."""
 
+import os
+import sys
+
 import streamlit as st
 from dotenv import load_dotenv
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from minutes_generator import LLMError, ValidationError, generate_minutes
 from prompts import SUPPORTED_LANGUAGES
 
-load_dotenv()
+load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env"))
 
 UI_TEXT = {
     "English": {
